@@ -16,6 +16,7 @@ I'm currently learning Python through the 100 Days of Code course. This reposito
 | Rock Paper Scissors | Classic Rock Paper Scissors game |
 | Encode and Decode | Encodes and decodes text |
 | Guess the Number | A number guessing game |
+| Higher and Lower | guess which celeb has high followers|
 
 ## 🛠️ Concepts Practiced
 - Variables and Data Types
