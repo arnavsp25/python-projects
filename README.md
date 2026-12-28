@@ -19,6 +19,7 @@ I'm currently learning Python through the 100 Days of Code course. This reposito
 | Higher and Lower | guess which celeb has high followers|
 | Coffee Machine | Digital coffee Machine |
 | Quiz game | normal quiz game |
+| Turtle race | turtle race game using turtle library |
 
 ## 🛠️ Concepts Practiced
 - Variables and Data Types
